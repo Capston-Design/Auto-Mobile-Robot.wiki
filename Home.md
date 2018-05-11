@@ -9,10 +9,12 @@ Ubuntu Time Setting Error
 -------------
 <https://askubuntu.com/questions/214246/how-to-fix-wrong-system-time-and-date>
 
-JetsonBoard ROS Install
--------------
-<http://www.jetsonhacks.com/2017/03/27/robot-operating-system-ros-nvidia-jetson-tx2/>
-
 SSH PowerForwarding Setting
 -------------
 <http://ict-nroo.tistory.com/7>
+
+JetsonBoard에 관한 내용
+=============
+JetsonBoard ROS Install
+-------------
+<http://www.jetsonhacks.com/2017/03/27/robot-operating-system-ros-nvidia-jetson-tx2/>
