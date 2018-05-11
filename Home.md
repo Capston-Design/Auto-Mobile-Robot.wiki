@@ -3,7 +3,7 @@
 
 TTY Permission Denied Error
 -------------
-http://js-cristo.blogspot.kr/2012/05/tty.html?m=1
+<http://js-cristo.blogspot.kr/2012/05/tty.html?m=1>
 
 Ubuntu Time Setting Error
 -------------
