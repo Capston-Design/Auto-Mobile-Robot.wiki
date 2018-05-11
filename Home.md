@@ -2,13 +2,17 @@
 =============
 
 <TTY Permission Denied Error>
+-------------
 http://js-cristo.blogspot.kr/2012/05/tty.html?m=1
 
 <Ubuntu Time Setting Error>
+-------------
 https://askubuntu.com/questions/214246/how-to-fix-wrong-system-time-and-date
 
 <JetsonBoard ROS Install>
+-------------
 http://www.jetsonhacks.com/2017/03/27/robot-operating-system-ros-nvidia-jetson-tx2/
 
 <SSH PowerForwarding Setting>
+-------------
 http://ict-nroo.tistory.com/7
