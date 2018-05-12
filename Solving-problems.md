@@ -34,3 +34,7 @@
       $ catkin_make
       $ source ~/.bashrc
    > 참고자료 : https://github.com/peter-moran/jetson_csi_cam
+
+# **3. roslaunch에 관한 내용**
+   ## roslaunch Option
+   > 참고자료 : http://enssionaut.com/xe/board_robotics/974
