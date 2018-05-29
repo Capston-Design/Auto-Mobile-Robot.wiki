@@ -38,3 +38,7 @@
 # **3. roslaunch에 관한 내용**
    ## roslaunch Option
    > 참고자료 : http://enssionaut.com/xe/board_robotics/974
+
+# **4. OpenCV Extra Modules에 관한 내용**
+   ## OpenCV Install
+   > 참고자료 : http://dejavuqa.tistory.com/117
