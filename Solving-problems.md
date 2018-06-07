@@ -21,6 +21,9 @@
       $ ./installROSTX2
    > 참고자료 : http://www.jetsonhacks.com/2017/03/27/robot-operating-system-ros-nvidia-jetson-tx2/
 
+   ## JetsonBoard Setting
+   > 참고자료 : https://blog.hoonyhan.com/2017/07/01/nvidia-jetson-tx2-developer-kit-%EA%B0%9C%EB%B4%89%EA%B8%B0/
+
    ## JetsonBoard CSI_Camera Install
       $ cd ~/catkin_ws/src
       $ git clone https://github.com/peter-moran/jetson_csi_cam.git
